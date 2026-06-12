@@ -1,0 +1,45 @@
+.comentario {
+    width: 350px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 12px;
+
+    padding: 14px;
+    margin: 15px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.comentario-profile {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 2px solid #ff0066;
+}
+
+.comentario-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.comentario-content h3 {
+    margin: 0;
+    font-size: 15px;
+    color: #262626;
+}
+
+.comentario-content p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #444;
+    line-height: 1.4;
+}

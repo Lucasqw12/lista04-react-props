@@ -1,0 +1,24 @@
+.cards{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 10px 50px 10px 50px;
+}
+.posts {
+  display: flex;
+}
+.comentario {
+  display: flex;
+  width: 96%;
+}
+.CardImagem{
+  display: flex;
+}
+.aluno1{
+  display: flex;
+  width: 96%;
+}
+.menuApp{
+  display: flex;
+}
